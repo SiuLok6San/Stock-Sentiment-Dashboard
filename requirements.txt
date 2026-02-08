@@ -1,0 +1,7 @@
+streamlit
+requests
+feedparser
+pandas
+plotly
+pydantic
+python-dateutil
